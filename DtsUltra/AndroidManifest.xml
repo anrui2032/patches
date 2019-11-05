@@ -7,9 +7,11 @@
     <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED"/>
     <uses-permission android:name="android.permission.BLUETOOTH"/>
     <uses-permission android:name="android.permission.MODIFY_AUDIO_SETTINGS"/>
+    <uses-permission android:name="android.permission.MODIFY_DEFAULT_AUDIO_EFFECTS"/>
     <permission android:description="@string/dts_permission_effect_description" android:label="@string/dts_permission_effect_title" android:name="com.dts.permission.DTS_EFFECT" android:protectionLevel="normal"/>
     <uses-permission android:name="com.dts.permission.DTS_EFFECT"/>
     <application android:allowBackup="true" android:appComponentFactory="androidx.core.app.CoreComponentFactory" android:icon="@mipmap/dts_dtsx_icon" android:label="@string/app_name" android:theme="@style/AppTheme">
+        <uses-library android:name="android.media.audiofx" android:required="true"/>
         <activity android:configChanges="orientation|screenLayout|screenSize" android:label="@string/app_short_name" android:launchMode="singleTask" android:name="com.dts.dtsxultra.activities.MainActivity" android:screenOrientation="user" android:theme="@style/AppTheme"/>
         <activity android:label="@string/app_short_name" android:launchMode="singleTask" android:name="com.dts.dtsxultra.activities.ListeningProfileActivity"/>
         <activity android:configChanges="orientation|screenLayout|screenSize" android:exported="true" android:label="@string/app_short_name" android:name="com.dts.dtsxultra.activities.SplashActivity" android:screenOrientation="user">
@@ -18,7 +20,7 @@
                 <category android:name="android.intent.category.LAUNCHER"/>
             </intent-filter>
             <intent-filter>
-                <action android:name="android.intent.zte.dts"/>
+                <action android:name="android.media.action.DISPLAY_AUDIO_EFFECT_CONTROL_PANEL"/>
                 <category android:name="android.intent.category.DEFAULT"/>
             </intent-filter>
         </activity>

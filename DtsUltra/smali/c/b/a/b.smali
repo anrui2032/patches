@@ -64,7 +64,7 @@
 
     new-instance v3, Lc/b/a/c;
 
-    const/16 v4, -0x16
+    const/4 v4, -0x0
 
     invoke-direct {v3, v1, v2, v0, v4}, Lc/b/a/c;-><init>(Ljava/util/UUID;Ljava/util/UUID;II)V
 
