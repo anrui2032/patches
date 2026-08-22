@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="abc_action_bar_home_description">Siirry etusivulle</string>
+    <string name="abc_action_bar_up_description">Siirry ylös</string>
+    <string name="abc_action_menu_overflow_description">Lisäasetukset</string>
+    <string name="abc_action_mode_done">Valmis</string>
+    <string name="abc_activity_chooser_view_see_all">Näytä kaikki</string>
+    <string name="abc_activitychooserview_choose_application">Valitse sovellus</string>
+    <string name="abc_capital_off">POIS PÄÄLTÄ</string>
+    <string name="abc_capital_on">PÄÄLLÄ</string>
+    <string name="abc_menu_alt_shortcut_label">Alt+</string>
+    <string name="abc_menu_ctrl_shortcut_label">Ctrl+</string>
+    <string name="abc_menu_delete_shortcut_label">delete</string>
+    <string name="abc_menu_enter_shortcut_label">enter</string>
+    <string name="abc_menu_function_shortcut_label">Fn+</string>
+    <string name="abc_menu_meta_shortcut_label">Meta+</string>
+    <string name="abc_menu_shift_shortcut_label">Vaihto+</string>
+    <string name="abc_menu_space_shortcut_label">välilyönti</string>
+    <string name="abc_menu_sym_shortcut_label">Sym+</string>
+    <string name="abc_prepend_shortcut_label">Valikko+</string>
+    <string name="abc_search_hint">Haku…</string>
+    <string name="abc_searchview_description_clear">Tyhjennä kysely</string>
+    <string name="abc_searchview_description_query">Hakukysely</string>
+    <string name="abc_searchview_description_search">Haku</string>
+    <string name="abc_searchview_description_submit">Lähetä kysely</string>
+    <string name="abc_searchview_description_voice">Puhehaku</string>
+    <string name="abc_shareactionprovider_share_with">Jaa…</string>
+    <string name="abc_shareactionprovider_share_with_application">Jaa: %s</string>
+    <string name="abc_toolbar_collapse_description">Tiivistä</string>
+    <string name="about_dts">Tietoja DTS:X Ultra -kuulokkeista</string>
+    <string name="about_facebook_button">Tykkää meistä <b>Facebookissa</b></string>
+    <string name="about_text_copyright">© 2017, Xperi. Kaikki oikeudet pidätetään.</string>
+    <string name="about_text_main1">"DTS:llä uskomme, että äänellä on väliä. Kuunteletpa sitten musiikkia, katsot elokuvaa tai pelaat, ääni, joka todella ympäröi sinut, asettaa sinut keskipisteeseen.
+
+DTS on omistautunut tuottamaan sinulle ääntä sellaisena, kuin artisti on sen tallentanut. DTS:X Ultra™ tarjoaa tämän laadukkaan kokemuksen ja mukauttaa äänen sekä korviisi että kuulokkeisiin."</string>
+    <string name="about_twitter_button">Seuraa meitä <b>Twitterissä</b></string>
+    <string name="about_website_button">Käy <b>verkkosivustollamme</b></string>
+    <string name="cd_about_facebook">DTS:n Facebook-sivu</string>
+    <string name="cd_about_website">DTS:X Ultra - verkkosivuston linkki</string>
+    <string name="general_dts_subtitle">Panoraama-surround-ääni</string>
+    <string name="general_headphone_title">Langalliset kuulokkeet</string>
+    <string name="general_preference_title">Stereoasetus</string>
+    <string name="headphone_actionbar_title">Langalliset kuulokkeet</string>
+    <string name="headphone_title">Optimoitu äänivalinta</string>
+    <string name="loading">Ladataan</string>
+    <string name="msg_dts_disabled">DTS:X Ultra pois käytöstä. Saat tämän ominaisuuden käyttöön ottamalla DTS:X Ultra käyttöön.</string>
+    <string name="ok">OK</string>
+    <string name="preference_actionbar_title">Stereoasetus</string>
+    <string name="preference_infront_subtitle">Tuo äänen eteen, kuten kaksi kaiutinta edessäsi</string>
+    <string name="preference_infront_title">Etuala</string>
+    <string name="preference_title">Stereosisällön ensisijainen ääni</string>
+    <string name="preference_traditional_subtitle">Tuo äänen lähelle päätäsi - perinteinen kokemus</string>
+    <string name="preference_traditional_title">Perinteinen</string>
+    <string name="preference_wide_subtitle">Korostaa alkuperäisen stereotallenteen ilmavuutta</string>
+    <string name="preference_wide_title">Laaja</string>
+    <string name="reset">Nollaa</string>
+    <string name="search_menu_title">Haku</string>
+    <string name="status_bar_notification_info_overflow">999+</string>
+</resources>

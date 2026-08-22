@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?><manifest xmlns:android="http://schemas.android.com/apk/res/android" android:compileSdkVersion="31" android:compileSdkVersionCodename="12" package="com.dts.dtsxultra" platformBuildVersionCode="31" platformBuildVersionName="12">
+    <uses-permission android:name="android.permission.BROADCAST_CLOSE_SYSTEM_DIALOGS"/>
+    <uses-permission android:name="android.permission.READ_PHONE_STATE"/>
+    <uses-permission android:name="android.permission.ACCESS_BACKGROUND_LOCATION"/>
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE"/>
+    <uses-feature android:name="android.hardware.usb.host"/>
+    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED"/>
+    <uses-permission android:name="android.permission.BLUETOOTH"/>
+    <uses-permission android:name="android.permission.MODIFY_AUDIO_SETTINGS"/>
+    <permission android:description="@string/dts_permission_effect_description" android:label="@string/dts_permission_effect_title" android:name="com.dts.permission.DTS_EFFECT" android:protectionLevel="normal"/>
+    <uses-permission android:name="com.dts.permission.DTS_EFFECT"/>
+    <application android:allowBackup="true" android:appComponentFactory="androidx.core.app.CoreComponentFactory" android:icon="@mipmap/dts_dtsx_icon" android:label="@string/app_name" android:theme="@style/AppTheme">
+        <activity android:configChanges="orientation|screenLayout|screenSize" android:label="@string/app_short_name" android:launchMode="singleTask" android:name="com.dts.dtsxultra.activities.MainActivity" android:screenOrientation="user" android:theme="@style/AppTheme"/>
+        <activity android:label="@string/app_short_name" android:launchMode="singleTask" android:name="com.dts.dtsxultra.activities.ListeningProfileActivity"/>
+        <activity android:configChanges="orientation|screenLayout|screenSize" android:exported="true" android:label="@string/app_short_name" android:name="com.dts.dtsxultra.activities.SplashActivity" android:screenOrientation="user">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.zte.dts"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:configChanges="orientation|screenLayout|screenSize" android:launchMode="singleTask" android:name="com.dts.dtsxultra.activities.AccessorySelectionActivity"/>
+        <receiver android:enabled="true" android:exported="true" android:label="EventReceiver" android:name="com.dts.dtsxultra.receivers.EventReceiver">
+            <intent-filter>
+                <action android:name="android.intent.action.BOOT_COMPLETED"/>
+                <action android:name="dts.dtssdk.intent.action.AUDIO_ROUTE_CHANGED"/>
+                <action android:name="dts.dtssdk.intent.action.RECOGNIZED_BLUETOOTH_ACCESSORY_CONNECTED"/>
+                <action android:name="dts.dtssdk.intent.action.UNRECOGNIZED_BLUETOOTH_ACCESSORY_CONNECTED"/>
+                <action android:name="dts.dtssdk.intent.action.RECOGNIZED_USB_ACCESSORY_CONNECTED"/>
+                <action android:name="dts.dtssdk.intent.action.UNRECOGNIZED_USB_ACCESSORY_CONNECTED"/>
+                <action android:name="dts.dtssdk.intent.action.SET_DTS_ENABLED"/>
+                <action android:name="dts.dtssdk.intent.action.SET_DTS_DISABLED"/>
+                <action android:name="dts.dtssdk.intent.status.DTS_STATE_CHANGED"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </receiver>
+        <receiver android:enabled="true" android:exported="false" android:name="com.dts.dtsxultra.util.AccessoryNotificationManager$NotificationReceiver">
+            <intent-filter>
+                <action android:name="dts.dtsxultra.intent.action.EXPAND"/>
+                <action android:name="dts.dtsxultra.intent.action.TOGGLE"/>
+                <action android:name="dts.dtsxultra.intent.action.COLLAPSE"/>
+                <action android:name="dts.dtsxultra.intent.action.CHANGE"/>
+                <action android:name="dts.dtsxultra.intent.action.WIDE"/>
+                <action android:name="dts.dtsxultra.intent.action.FRONT"/>
+                <action android:name="dts.dtsxultra.intent.action.TRADITIONAL"/>
+                <action android:name="dts.dtsxultra.intent.action.DISMISS"/>
+            </intent-filter>
+        </receiver>
+        <receiver android:enabled="true" android:exported="false" android:name="com.dts.dtsxultra.util.BluetoothConnectionNotificationManager$NotificationReceiver">
+            <intent-filter>
+                <action android:name="dts.dtsxultra.intent.action.OK"/>
+                <action android:name="dts.dtsxultra.intent.action.SEARCH"/>
+                <action android:name="dts.dtsxultra.intent.action.CLOSE"/>
+                <action android:name="dts.dtsxultra.intent.action.BLUETOOTH_DISMISS"/>
+            </intent-filter>
+        </receiver>
+        <receiver android:enabled="true" android:exported="false" android:name="com.dts.dtsxultra.util.UsbConnectionNotificationManager$NotificationReceiver">
+            <intent-filter>
+                <action android:name="dts.dtsxultra.intent.action.USB_OK"/>
+                <action android:name="dts.dtsxultra.intent.action.USB_SEARCH"/>
+                <action android:name="dts.dtsxultra.intent.action.USB_CLOSE"/>
+                <action android:name="dts.dtsxultra.intent.action.USB_DISMISS"/>
+            </intent-filter>
+        </receiver>
+        <receiver android:enabled="true" android:exported="true" android:label="DtsIntentReceiver" android:name="com.dts.dtssdk.DtsBroadcastManager">
+            <intent-filter>
+                <action android:name="dts.dtssdk.intent.action.SET_DTS_ENABLED"/>
+                <action android:name="dts.dtssdk.intent.action.SET_DTS_DISABLED"/>
+                <action android:name="dts.dtssdk.intent.action.GET_DTS_STATE"/>
+                <action android:name="dts.dtssdk.intent.action.GET_INFO"/>
+            </intent-filter>
+        </receiver>
+        <receiver android:enabled="true" android:exported="true" android:label="BluetoothConnectionReceiver" android:name="com.dts.dtssdk.util.BluetoothConnectionManager$BluetoothConnectionReceiver">
+            <intent-filter>
+                <action android:name="android.bluetooth.device.action.ACL_CONNECTED"/>
+                <action android:name="android.bluetooth.device.action.ACL_DISCONNECTED"/>
+                <action android:name="android.bluetooth.a2dp.profile.action.CONNECTION_STATE_CHANGED"/>
+            </intent-filter>
+        </receiver>
+        <receiver android:enabled="true" android:exported="true" android:label="RouteChangeReceiver" android:name="com.dts.dtssdk.util.UsbConnectionManager$RouteChangeReceiver">
+            <intent-filter>
+                <action android:name="dts.dtssdk.intent.action.AUDIO_ROUTE_CHANGED"/>
+            </intent-filter>
+        </receiver>
+        <receiver android:enabled="true" android:exported="false" android:label="ServiceBroadcastReceiver" android:name="com.dts.dtssdk.DtsCore$ServiceBroadcastReceiver">
+            <intent-filter>
+                <action android:name="dts.dtssdk.intent.action.AUDIO_ROUTE_CHANGED"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </receiver>
+        <service android:name="com.dts.dtssdk.util.NotificationService"/>
+    </application>
+</manifest>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="button_text_normal">#fff6f6f6</color>
+    <color name="default_text_color">#fffafafa</color>
+    <color name="lp_dial_button">#ff5a5d5a</color>
+    <color name="off_white">#ff5a5d5a</color>
+    <color name="standard_textcolor">#fff6f6f6</color>
+    <color name="switch_tail_off_color">#ff656565</color>
+    <color name="switch_tail_on_color">#ff5d3729</color>
+    <color name="title_textcolor">#fff6f6f6</color>
+    <color name="track_off">#fffafafa</color>
+</resources>
